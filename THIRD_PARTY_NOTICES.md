@@ -20,3 +20,8 @@ The installer executable bundles Python, Tcl/Tk, requests, urllib3, certifi, cha
 ## 2BZ Audio Cutter
 
 The standalone Windows audio cutter bundles Python, FFmpeg/ffprobe, pywebview and their runtime dependencies. See [component notices and sources](Audio-Cutter/THIRD_PARTY_NOTICES.md); license texts are included in its release ZIP.
+
+
+## PoseWear install pack
+
+The files in `PoseWear/pack/ko/` are modified copies and a Korean translation of PoseWear v1.6.0 (https://github.com/atuizz/posewear), MIT License, Copyright (c) 2026 PoseWear contributors. The full license text is in `PoseWear/pack/ko/LICENSE-posewear.txt` and is included in the release ZIP. The installer downloads PoseWear itself, Node.js and the model weights from their original locations; they are not bundled.
