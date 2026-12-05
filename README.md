@@ -4,6 +4,16 @@
 
 English users: open **2BZ_FastH3_USDU_EN.json** from the ZIP, then use its clickable model-download note. [English setup guide](FastH3-USDU/START-HERE-en.md).
 
+## PoseWear 설치 팩 — 사진·옷·포즈 골라 입히기 (한국어판)
+
+사람 사진, 옷, 포즈를 고르면 내 ComfyUI(Qwen Image Edit 2511)가 옷을 입혀 주는 웹앱 PoseWear를 bat 하나로 설치·실행합니다. Node.js·본체·모델 4개를 없는 것만 받고, 3분 제한에 맞춘 4스텝 라이트닝 워크플로와 한국어 화면을 넣었습니다.
+
+**[설치 팩 ZIP 다운로드 · v1.0.0](https://github.com/nicekriss/2BZ-ComfyUI-Workflows/releases/download/posewear-pack-v1.0.0/2BZ-PoseWear-Pack-v1.0.0.zip)** · [사용 안내](PoseWear/README.md)
+
+- 필요: Windows, 켜져 있는 ComfyUI(최신), 모델 약 31GB(이미 있으면 건너뜀)
+- 확인한 환경: RTX 3090 24GB (한 장 약 47초)
+- PoseWear: MIT. 라이브러리 그림은 출처마다 사용 조건이 다릅니다
+
 ## MiniMax H3 로컬 2K 리파이너 (Deno 8+2)
 
 H3 레퍼런스→영상에 NVIDIA Open-H3 2K 리파이너(Kijai 경량 LoRA)를 붙인 로컬 생성. Deno님이 공개한 8+2 방식(초안 8스텝 → 잠재 ×2 → 마지막 2스텝 리파인)에 한국어 프롬프트 번역·해상도 선택·초 단위 길이·메모리 절약 노드를 더했습니다.
