@@ -80,7 +80,7 @@
     }
   ],
   "abc_studio": {
-    "ref": "v0.4.7",
-    "sha256": "bae1f6ba4f5ccdededb8b47af2bada654bfb3fd4c482386943e22b91c3b266b4"
+    "ref": "v0.4.8",
+    "sha256": "335a2040783f4c6efbc1ffbe1e217998305bd44b80f0feac101c423ffce74b95"
   }
 }

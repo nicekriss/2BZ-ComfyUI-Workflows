@@ -1,5 +1,10 @@
 # Changes
 
+## yue2-v0.1.0-rc16
+
+- Pin ABC Studio v0.4.8, which adds "키 옮기기": the whole score moves to another key, with notes, chord names and key signature together, and `% verse`/`% chorus` marks stay in an unedited score. YuE2 follows the key of the score, so a key written only in Style does not change it.
+- ABC Studio v0.4.8 was released without a passing cross-vendor review, at the owner's request. Known limits are listed in its changelog.
+
 ## yue2-v0.1.0-rc15
 
 - Pin ABC Studio v0.4.7. Its SheetSage2 check refused every RTX 40 card ("sm_89 인데 설치된 Torch 는 ... 만 담고 있습니다"): official Torch builds list sm_86 and sm_90 but not sm_89, and the check required an exact name. It now follows CUDA's compatibility rule (sm_86 kernels run on sm_89; other generations need PTX). RTX 50 against an sm_90-only build is still refused. Reported on an RTX 4080 SUPER.
