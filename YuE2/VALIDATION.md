@@ -1,4 +1,12 @@
-# Validation · yue2-v0.1.0-rc15
+# Validation · yue2-v0.1.0-rc16
+
+## rc16 move key (2026-12-09)
+
+- Only the pinned ABC Studio changed (v0.4.7 → v0.4.8). The YuE2 bridge, workflow and model pins are identical to rc15.
+- The Aegukga score moved from A to C in ABC Studio gave songs in C in all 5 generations; asking for C in Style with the A score stayed in A.
+- 92 local scores × 8 distances (736 moves) all succeeded, and the editor page was driven headlessly: A → C, undo, octave moves, refusal at the end of the keyboard, and pasted text that is not loaded yet.
+- The cross-vendor review of ABC Studio v0.4.8 did not pass (three runs). Two findings of the last run were fixed afterwards and checked by tests only; the remaining ones concern rare notations and are listed in ABC Studio's changelog.
+- The v0.4.8 archive SHA256 and file fingerprint were taken from the published tag; two downloads hashed identically.
 
 ## rc15 RTX 40 GPU check (2026-11-26)
 
