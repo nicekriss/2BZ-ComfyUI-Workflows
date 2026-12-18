@@ -105,23 +105,55 @@ if (Test-Path (Join-Path $Ko 'i18n-ko.js')) {
 
 # 4) 모델 4개 ----------------------------------------------------------------
 Step 4 '모델 4개 확인 (없으면 자동으로 받기)'
-$paths = Get-Json "$Comfy/internal/folder_paths"
+# 커스텀 노드가 vae/VAE처럼 대소문자만 다른 폴더 이름을 등록하면 PowerShell 5.1 기본 JSON 해석이
+# 실패해 글자 그대로 돌아옴(12-18 포터블 사용자 제보) -> 대소문자 구분 해석기로 직접 읽기
+function Get-FolderPaths($url) {
+  try {
+    $raw = (Invoke-WebRequest -Uri $url -UseBasicParsing -TimeoutSec 8).Content
+    Add-Type -AssemblyName System.Web.Extensions
+    $js = New-Object System.Web.Script.Serialization.JavaScriptSerializer
+    $js.MaxJsonLength = 67108864
+    return $js.DeserializeObject($raw)
+  } catch { return $null }
+}
+# 자동으로 못 찾으면 ComfyUI 폴더를 직접 받기 (포터블은 ComfyUI_windows_portable 폴더를 넣어도 됨)
+function Ask-ModelsDir {
+  Write-Host ''
+  Write-Host '   [!] ComfyUI 모델 폴더를 자동으로 못 찾았어요.' -ForegroundColor Yellow
+  Write-Host '       ComfyUI 폴더를 이 창에 끌어다 놓고 Enter 를 눌러 주세요.' -ForegroundColor Yellow
+  Write-Host '       (포터블이면 ComfyUI_windows_portable 폴더째 넣어도 돼요)' -ForegroundColor Gray
+  while ($true) {
+    $d = (Read-Host '       폴더').Trim().Trim('"').Trim("'")
+    foreach ($c in @((Join-Path $d 'models'), (Join-Path $d 'ComfyUI\models'), $d)) {
+      if ($d -and (Split-Path $c -Leaf) -eq 'models' -and (Test-Path $c)) { return $c }
+    }
+    Write-Host '       그 안에 models 폴더가 안 보여요. 다시 넣어 주세요.' -ForegroundColor Red
+  }
+}
+$paths = Get-FolderPaths "$Comfy/internal/folder_paths"
 $alias = @{ diffusion_models = @('diffusion_models', 'unet'); text_encoders = @('text_encoders', 'clip'); vae = @('vae'); loras = @('loras') }
+$manual = $env:PW_MODELS_DIR
 $todo = @()
 foreach ($m in $Models) {
+  $dst = $null
   if ($env:PW_MODELS_DIR) {
     $dst = Join-Path $env:PW_MODELS_DIR $m.dir
     $have = Test-Path (Join-Path $dst $m.name)
   } else {
     $list = Get-Json "$Comfy/models/$($m.dir)"
     $have = $list -and ($list -contains $m.name)
-    $dst = $null
-    if ($paths -and $paths.($m.dir)) {
-      $ps = @($paths.($m.dir) | Where-Object { $_ -notmatch '\\output\\' })
+  }
+  if (-not $have -and -not $dst) {
+    if ($paths -is [System.Collections.IDictionary] -and $paths.ContainsKey($m.dir)) {
+      $ps = @($paths[$m.dir] | Where-Object { $_ -is [string] -and $_ -notmatch '\\output\\' })
       foreach ($a in $alias[$m.dir]) { if (-not $dst) { $dst = $ps | Where-Object { (Split-Path $_ -Leaf) -eq $a } | Select-Object -First 1 } }
       if (-not $dst) { $dst = $ps | Select-Object -First 1 }
     }
-    if (-not $dst) { Fail "ComfyUI 모델 폴더를 못 찾았어요. ComfyUI를 최신 버전으로 업데이트해 주세요." }
+    if (-not $dst) {
+      if (-not $manual) { $manual = Ask-ModelsDir }
+      $dst = Join-Path $manual $m.dir
+      foreach ($a in $alias[$m.dir]) { if (Test-Path (Join-Path $manual $a)) { $dst = Join-Path $manual $a; break } }
+    }
   }
   $label = "models\$($m.dir)\$($m.name)"
   if ($have) { Ok "있음  $label" } else { Info ("없음  $label  (" + $m.gb + 'GB)'); $todo += @{ m = $m; dst = $dst; label = $label } }
