@@ -4,6 +4,16 @@
 
 English users: open **2BZ_FastH3_USDU_EN.json** from the ZIP, then use its clickable model-download note. [English setup guide](FastH3-USDU/START-HERE-en.md).
 
+## Ideogram 4.6 · FLUX 3 Klein — BBox로 자리 지정 + Snapback 이어 고치기
+
+ComfyUI 기본 노드 `Create Bounding Boxes`로 사람·물건·글자가 들어갈 자리를 정해서 그립니다. Ideogram 4.6은 얼굴 사진까지 넣어 정한 칸에 그 사람을 넣고, 같은 BBox를 FLUX 3 Klein에도 씁니다. 편집을 여러 번 이어 할 때 안 고친 곳을 원본 그대로 두는 Snapback 판(Klein·Qwen-Image 2.1)도 같이 넣었습니다.
+
+**[Ideogram 4.6 BBox + 얼굴 (JSON)](https://raw.githubusercontent.com/nicekriss/2BZ-ComfyUI-Workflows/main/Ideogram-4.6/2BZ_Ideogram46_BBox_Face.json)** · [Klein BBox (JSON)](https://raw.githubusercontent.com/nicekriss/2BZ-ComfyUI-Workflows/main/Ideogram-4.6/2BZ_FLUX3_Klein_BBox.json) · [사용 안내 · Snapback 판](Ideogram-4.6/README.md)
+
+- 필요: ComfyUI 0.48.0 이상, 커스텀 노드 없음, 모델은 Hugging Face 약관 동의 후 받기
+- 확인한 환경: RTX 3090 24GB (Ideogram 4.6 4MP 얼굴 2장 + BBox 한 장 65~68초)
+- 모델 라이선스: Ideogram 4.6 dev는 최근 12개월 매출 100만 달러 미만이면 상업 이용 가능
+
 ## 한줄쇼츠 — 대본 넣으면 정보 쇼츠 완성 (ComfyUI · H3 · VoxCPM2)
 
 대본을 붙여 넣으면 내 ComfyUI가 목소리(VoxCPM2)·그림(H3 Image)·영상(H3)·자막을 만들어 세로 쇼츠로 완성합니다. 컷마다 무엇을 보여 줄지는 LM Studio의 로컬 언어 모델이 정하고, 거슬리는 컷은 한국어로 말해서 다시 만듭니다.
