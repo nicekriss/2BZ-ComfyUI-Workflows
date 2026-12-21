@@ -9,7 +9,7 @@
 | [2BZ_FLUX3_Klein_Edit_Snapback.json](https://raw.githubusercontent.com/nicekriss/2BZ-ComfyUI-Workflows/main/Ideogram-4.6/2BZ_FLUX3_Klein_Edit_Snapback.json) | Klein 편집 + Snapback(안 고친 곳은 원본 그대로) |
 | [2BZ_QwenImage21_Edit_Snapback.json](https://raw.githubusercontent.com/nicekriss/2BZ-ComfyUI-Workflows/main/Ideogram-4.6/2BZ_QwenImage21_Edit_Snapback.json) | Qwen-Image 2.1 편집 + Snapback |
 
-**여는 법:** 위 링크를 누르면 json 파일이 받아집니다(GitHub 파일 화면에서는 오른쪽 위 다운로드 버튼). 받은 파일을 ComfyUI 화면에 끌어다 놓으면 열립니다. 모델 링크와 받을 폴더는 워크플로 안 `⓪ 먼저 읽기` 메모에도 있습니다.
+**여는 법:** 이 페이지 위쪽 파일 목록에서 파일 이름을 누르고, 오른쪽 위 다운로드 버튼(Download raw file)으로 json을 받습니다. 받은 파일을 ComfyUI 화면에 끌어다 놓으면 열립니다. 표의 링크는 json 원본 주소라 브라우저에서는 글자로 열리니, 그때는 `Ctrl+S`로 저장하면 됩니다. 모델 링크와 받을 폴더는 워크플로 안 `⓪ 먼저 읽기` 메모에도 있습니다.
 
 **쓰던 워크플로에 사진만 넣고 싶으면:** `ReferenceMultiLatent`(기본 노드) 하나를 프롬프트 노드와 가이더 사이에 끼우고, `vae`와 사진(`image0`)만 연결하면 됩니다.
 
