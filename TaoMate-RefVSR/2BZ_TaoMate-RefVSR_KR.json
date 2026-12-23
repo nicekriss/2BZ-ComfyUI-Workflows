@@ -1,0 +1,1966 @@
+{
+ "id": "49c8307b-2c52-59cb-a5b5-bd7900729f6b",
+ "revision": 3,
+ "last_node_id": 25,
+ "last_link_id": 29,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "LoadVideo",
+   "pos": [
+    832,
+    115
+   ],
+   "size": [
+    382,
+    389
+   ],
+   "order": 0,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "file",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "file"
+     }
+    },
+    {
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "link": null,
+     "widget": {
+      "name": "upload"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "VIDEO",
+     "type": "VIDEO",
+     "slot_index": 0,
+     "links": [
+      1
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadVideo",
+    "cnr_id": "comfy-core",
+    "ver": "0.49.0"
+   },
+   "title": "① 480p 영상 불러오기 (24fps)",
+   "widgets_values": [
+    "A_input.mp4",
+    "image"
+   ],
+   "widgets_values_named": {
+    "file": "A_input.mp4",
+    "upload": "image"
+   },
+   "color": "#1e464b",
+   "bgcolor": "#1c3339"
+  },
+  {
+   "id": 23,
+   "type": "LoadImage",
+   "pos": [
+    1244,
+    115
+   ],
+   "size": [
+    382,
+    389
+   ],
+   "order": 1,
+   "mode": 4,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "image",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "image"
+     }
+    },
+    {
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "widget": {
+      "name": "upload"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "slot_index": 0,
+     "links": [
+      27
+     ]
+    },
+    {
+     "name": "MASK",
+     "type": "MASK",
+     "slot_index": 1,
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadImage",
+    "cnr_id": "comfy-core",
+    "ver": "0.49.0"
+   },
+   "title": "HD 첫 프레임 (선택 · 첫 장면과 같은 사진일 때만)",
+   "widgets_values": [
+    "A_ref1.png",
+    "image"
+   ],
+   "widgets_values_named": {
+    "image": "A_ref1.png",
+    "upload": "image"
+   },
+   "color": "#674a2f",
+   "bgcolor": "#453423"
+  },
+  {
+   "id": 21,
+   "type": "LoadImage",
+   "pos": [
+    832,
+    600
+   ],
+   "size": [
+    382,
+    389
+   ],
+   "order": 2,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "image",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "image"
+     }
+    },
+    {
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "widget": {
+      "name": "upload"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "slot_index": 0,
+     "links": [
+      25
+     ]
+    },
+    {
+     "name": "MASK",
+     "type": "MASK",
+     "slot_index": 1,
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadImage",
+    "cnr_id": "comfy-core",
+    "ver": "0.49.0"
+   },
+   "title": "② 제품 사진 1 (정면) = <Picture 1>",
+   "widgets_values": [
+    "A_ref1.png",
+    "image"
+   ],
+   "widgets_values_named": {
+    "image": "A_ref1.png",
+    "upload": "image"
+   },
+   "color": "#344366",
+   "bgcolor": "#222f47"
+  },
+  {
+   "id": 22,
+   "type": "LoadImage",
+   "pos": [
+    1244,
+    600
+   ],
+   "size": [
+    382,
+    389
+   ],
+   "order": 3,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "image",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "image"
+     }
+    },
+    {
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "widget": {
+      "name": "upload"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "slot_index": 0,
+     "links": [
+      26
+     ]
+    },
+    {
+     "name": "MASK",
+     "type": "MASK",
+     "slot_index": 1,
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadImage",
+    "cnr_id": "comfy-core",
+    "ver": "0.49.0"
+   },
+   "title": "제품 사진 2 (옆면 등) = <Picture 2>",
+   "widgets_values": [
+    "A_ref2.png",
+    "image"
+   ],
+   "widgets_values_named": {
+    "image": "A_ref2.png",
+    "upload": "image"
+   },
+   "color": "#344366",
+   "bgcolor": "#222f47"
+  },
+  {
+   "id": 2,
+   "type": "VAELoader",
+   "pos": [
+    1730,
+    115
+   ],
+   "size": [
+    399,
+    84
+   ],
+   "order": 4,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "vae_name",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "vae_name"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "VAE",
+     "type": "VAE",
+     "slot_index": 0,
+     "links": [
+      2,
+      9,
+      21
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAELoader",
+    "cnr_id": "comfy-core",
+    "ver": "0.49.0",
+    "models": [
+     {
+      "name": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_int8_convrot.safetensors",
+      "directory": "vae"
+     }
+    ]
+   },
+   "title": "H3 영상 VAE",
+   "widgets_values": [
+    "minimax_h3_video_vae_int8_convrot.safetensors"
+   ],
+   "widgets_values_named": {
+    "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+   },
+   "color": "#303f58",
+   "bgcolor": "#202f44"
+  },
+  {
+   "id": 3,
+   "type": "VAELoader",
+   "pos": [
+    1730,
+    295
+   ],
+   "size": [
+    399,
+    84
+   ],
+   "order": 5,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "vae_name",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "vae_name"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "VAE",
+     "type": "VAE",
+     "slot_index": 0,
+     "links": [
+      3
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAELoader",
+    "cnr_id": "comfy-core",
+    "ver": "0.49.0",
+    "models": [
+     {
+      "name": "minimax_h3_audio_vae_fp32.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors",
+      "directory": "vae"
+     }
+    ]
+   },
+   "title": "H3 오디오 VAE",
+   "widgets_values": [
+    "minimax_h3_audio_vae_fp32.safetensors"
+   ],
+   "widgets_values_named": {
+    "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+   },
+   "color": "#303f58",
+   "bgcolor": "#202f44"
+  },
+  {
+   "id": 5,
+   "type": "TaoMateUpsamplerLoader",
+   "pos": [
+    1730,
+    475
+   ],
+   "size": [
+    399,
+    85
+   ],
+   "order": 6,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "model_name",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "model_name"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "LATENT_UPSCALE_MODEL",
+     "type": "LATENT_UPSCALE_MODEL",
+     "slot_index": 0,
+     "links": [
+      4
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "TaoMateUpsamplerLoader",
+    "models": [
+     {
+      "name": "TaoMate-RefVSR-upsampler.safetensors",
+      "url": "https://huggingface.co/Denoche/ComfyUI-TaoMate-RefVSR/resolve/main/TaoMate-RefVSR-upsampler.safetensors",
+      "directory": "latent_upscale_models"
+     }
+    ]
+   },
+   "title": "RefVSR 업샘플러 (크기 키우는 모델)",
+   "widgets_values": [
+    "TaoMate-RefVSR-upsampler.safetensors"
+   ],
+   "widgets_values_named": {
+    "model_name": "TaoMate-RefVSR-upsampler.safetensors"
+   },
+   "color": "#303f58",
+   "bgcolor": "#202f44"
+  },
+  {
+   "id": 7,
+   "type": "CLIPLoader",
+   "pos": [
+    1730,
+    668
+   ],
+   "size": [
+    399,
+    156
+   ],
+   "order": 7,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "clip_name",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "clip_name"
+     }
+    },
+    {
+     "name": "type",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "type"
+     }
+    },
+    {
+     "name": "device",
+     "type": "COMBO",
+     "link": null,
+     "shape": 7,
+     "widget": {
+      "name": "device"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "CLIP",
+     "type": "CLIP",
+     "slot_index": 0,
+     "links": [
+      8
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CLIPLoader",
+    "cnr_id": "comfy-core",
+    "ver": "0.49.0",
+    "models": [
+     {
+      "name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "directory": "text_encoders"
+     }
+    ]
+   },
+   "title": "텍스트 인코더 (Qwen3-VL)",
+   "widgets_values": [
+    "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+    "minimax",
+    "default"
+   ],
+   "widgets_values_named": {
+    "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+    "type": "minimax",
+    "device": "default"
+   },
+   "color": "#303f58",
+   "bgcolor": "#202f44"
+  },
+  {
+   "id": 9,
+   "type": "UNETLoader",
+   "pos": [
+    2710,
+    115
+   ],
+   "size": [
+    445,
+    110
+   ],
+   "order": 8,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "unet_name",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "unet_name"
+     }
+    },
+    {
+     "name": "weight_dtype",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "weight_dtype"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "slot_index": 0,
+     "links": [
+      10
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "UNETLoader",
+    "cnr_id": "comfy-core",
+    "ver": "0.49.0",
+    "models": [
+     {
+      "name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+      "directory": "diffusion_models"
+     }
+    ]
+   },
+   "title": "H3 Ref2VA 본체",
+   "widgets_values": [
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "default"
+   ],
+   "widgets_values_named": {
+    "unet_name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "weight_dtype": "default"
+   },
+   "color": "#483858",
+   "bgcolor": "#31273d"
+  },
+  {
+   "id": 10,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    2710,
+    313
+   ],
+   "size": [
+    445,
+    115
+   ],
+   "order": 9,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 10
+    },
+    {
+     "name": "lora_name",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "lora_name"
+     }
+    },
+    {
+     "name": "strength_model",
+     "type": "FLOAT",
+     "link": null,
+     "widget": {
+      "name": "strength_model"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "slot_index": 0,
+     "links": [
+      11
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoraLoaderModelOnly",
+    "cnr_id": "comfy-core",
+    "ver": "0.49.0",
+    "models": [
+     {
+      "name": "TaoMate-RefVSR-1550-raw-PCA-r16.safetensors",
+      "url": "https://huggingface.co/Denoche/ComfyUI-TaoMate-RefVSR/resolve/main/TaoMate-RefVSR-1550-raw-PCA-r16.safetensors",
+      "directory": "loras"
+     }
+    ]
+   },
+   "title": "RefVSR LoRA (강도 1.0)",
+   "widgets_values": [
+    "TaoMate-RefVSR-1550-raw-PCA-r16.safetensors",
+    1.0
+   ],
+   "widgets_values_named": {
+    "lora_name": "TaoMate-RefVSR-1550-raw-PCA-r16.safetensors",
+    "strength_model": 1.0
+   },
+   "color": "#483858",
+   "bgcolor": "#31273d"
+  },
+  {
+   "id": 24,
+   "flags": {},
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 11
+    },
+    {
+     "name": "attention",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "attention"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "slot_index": 0,
+     "links": [
+      28
+     ]
+    }
+   ],
+   "widgets_values": [
+    "comfy kitchen attention"
+   ],
+   "widgets_values_named": {
+    "attention": "comfy kitchen attention"
+   },
+   "type": "ModelAttentionBackend",
+   "title": "어텐션 백엔드",
+   "properties": {
+    "Node name for S&R": "ModelAttentionBackend",
+    "cnr_id": "comfy-core",
+    "ver": "0.49.0"
+   },
+   "pos": [
+    2710,
+    514
+   ],
+   "size": [
+    445,
+    85
+   ],
+   "color": "#483858",
+   "bgcolor": "#31273d",
+   "order": 10
+  },
+  {
+   "id": 25,
+   "flags": {},
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 28
+    },
+    {
+     "name": "selection.keep_percent",
+     "type": "FLOAT",
+     "link": null,
+     "widget": {
+      "name": "selection.keep_percent"
+     }
+    },
+    {
+     "name": "selection",
+     "type": "COMFY_DYNAMICCOMBO_V3",
+     "link": null,
+     "widget": {
+      "name": "selection"
+     }
+    },
+    {
+     "name": "start_percent",
+     "type": "FLOAT",
+     "link": null,
+     "widget": {
+      "name": "start_percent"
+     }
+    },
+    {
+     "name": "end_percent",
+     "type": "FLOAT",
+     "link": null,
+     "widget": {
+      "name": "end_percent"
+     }
+    },
+    {
+     "name": "dense_blocks",
+     "type": "STRING",
+     "link": null,
+     "widget": {
+      "name": "dense_blocks"
+     }
+    },
+    {
+     "name": "min_tokens",
+     "type": "INT",
+     "link": null,
+     "widget": {
+      "name": "min_tokens"
+     }
+    },
+    {
+     "name": "extra_tokens",
+     "type": "INT",
+     "link": null,
+     "widget": {
+      "name": "extra_tokens"
+     }
+    },
+    {
+     "name": "sink_conditioning",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "sink_conditioning"
+     }
+    },
+    {
+     "name": "verbose",
+     "type": "BOOLEAN",
+     "link": null,
+     "widget": {
+      "name": "verbose"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "slot_index": 0,
+     "links": [
+      29
+     ]
+    }
+   ],
+   "widgets_values": [
+    "sol-attn",
+    1.3,
+    0.0,
+    1.0,
+    "",
+    12288,
+    256,
+    "exact_kv_and_rows",
+    false
+   ],
+   "widgets_values_named": {
+    "selection": "sol-attn",
+    "start_percent": 0.0,
+    "end_percent": 1.0,
+    "dense_blocks": "",
+    "min_tokens": 12288,
+    "extra_tokens": 256,
+    "sink_conditioning": "exact_kv_and_rows",
+    "verbose": false,
+    "selection.tau": 1.3
+   },
+   "type": "BlockSparseAttention",
+   "title": "희소 어텐션 (sol-attn)",
+   "properties": {
+    "Node name for S&R": "BlockSparseAttention",
+    "cnr_id": "comfy-core",
+    "ver": "0.49.0"
+   },
+   "pos": [
+    2710,
+    688
+   ],
+   "size": [
+    445,
+    298
+   ],
+   "color": "#483858",
+   "bgcolor": "#31273d",
+   "order": 11
+  },
+  {
+   "id": 4,
+   "type": "TaoMateVSRPrepare",
+   "pos": [
+    2180,
+    115
+   ],
+   "size": [
+    420,
+    236
+   ],
+   "order": 12,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "video",
+     "type": "VIDEO",
+     "link": 1
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 2
+    },
+    {
+     "name": "audio_vae",
+     "type": "VAE",
+     "link": 3
+    },
+    {
+     "name": "scale",
+     "type": "INT",
+     "link": null,
+     "widget": {
+      "name": "scale"
+     }
+    },
+    {
+     "name": "output_width",
+     "type": "INT",
+     "link": null,
+     "widget": {
+      "name": "output_width"
+     }
+    },
+    {
+     "name": "output_height",
+     "type": "INT",
+     "link": null,
+     "widget": {
+      "name": "output_height"
+     }
+    },
+    {
+     "name": "hd_first_frame",
+     "type": "IMAGE",
+     "link": 27,
+     "shape": 7
+    }
+   ],
+   "outputs": [
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "slot_index": 0,
+     "links": [
+      5
+     ]
+    },
+    {
+     "name": "width",
+     "type": "INT",
+     "slot_index": 1,
+     "links": [
+      6
+     ]
+    },
+    {
+     "name": "height",
+     "type": "INT",
+     "slot_index": 2,
+     "links": [
+      7
+     ]
+    },
+    {
+     "name": "info",
+     "type": "TAOMATE_VIDEO_INFO",
+     "slot_index": 3,
+     "links": [
+      23
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "TaoMateVSRPrepare"
+   },
+   "title": "영상 인코딩 · ③ 몇 배로 키울지 (3 = 480p→1440p)",
+   "widgets_values": [
+    3,
+    0,
+    0
+   ],
+   "widgets_values_named": {
+    "scale": 3,
+    "output_width": 0,
+    "output_height": 0
+   },
+   "color": "#303f58",
+   "bgcolor": "#202f44"
+  },
+  {
+   "id": 6,
+   "type": "MiniMaxH3LatentUpscaleWithModel",
+   "pos": [
+    2180,
+    443
+   ],
+   "size": [
+    420,
+    145
+   ],
+   "order": 13,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "model",
+     "type": "LATENT_UPSCALE_MODEL",
+     "link": 4
+    },
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "link": 5
+    },
+    {
+     "name": "width",
+     "type": "INT",
+     "link": 6,
+     "widget": {
+      "name": "width"
+     }
+    },
+    {
+     "name": "height",
+     "type": "INT",
+     "link": 7,
+     "widget": {
+      "name": "height"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "slot_index": 0,
+     "links": [
+      12
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "MiniMaxH3LatentUpscaleWithModel",
+    "cnr_id": "comfy-core",
+    "ver": "0.49.0"
+   },
+   "title": "잠재 공간에서 키우기",
+   "widgets_values": [
+    2560,
+    1440
+   ],
+   "widgets_values_named": {
+    "width": 2560,
+    "height": 1440
+   },
+   "color": "#303f58",
+   "bgcolor": "#202f44"
+  },
+  {
+   "id": 8,
+   "type": "TaoMateVSRConditioning",
+   "pos": [
+    2180,
+    675
+   ],
+   "size": [
+    420,
+    327
+   ],
+   "order": 14,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 8
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 9
+    },
+    {
+     "name": "prompt",
+     "type": "STRING",
+     "link": null,
+     "widget": {
+      "name": "prompt"
+     }
+    },
+    {
+     "name": "reference_1",
+     "type": "IMAGE",
+     "link": 25,
+     "shape": 7
+    },
+    {
+     "name": "reference_2",
+     "type": "IMAGE",
+     "shape": 7,
+     "link": 26
+    },
+    {
+     "name": "short_edge",
+     "type": "INT",
+     "link": null,
+     "widget": {
+      "name": "short_edge"
+     },
+     "shape": 7
+    }
+   ],
+   "outputs": [
+    {
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "slot_index": 0,
+     "links": [
+      14
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "TaoMateVSRConditioning"
+   },
+   "title": "④ 프롬프트 + 제품 사진",
+   "widgets_values": [
+    "subject_definitions:\n<Subject 1>: a single rectangular deep green osmanthus oolong tea box. <Picture 1> shows its front face and the scene. <Picture 2> shows only the narrow right face of the very same box.\n\nsummary:\n[reference generation] Restore the existing continuous five-second product shot of <Subject 1> on the wooden table. Match the original framing, camera push, hand, movement, shadows and focus at each frame.\n\nretention_analysis:\n<Picture 1> supplies the tea box front, subtle paper fibers, embossed gold flower, miniature tea garden, blossoms, typography, white cup at left and warm window light. <Picture 2> supplies the right panel only. Keep both panels firmly attached along the real folding edge. Retain every occlusion from the video. Each printed line follows its own face in perspective.\n\ndetailed_description:\nInitially the front faces the camera. A thin gold diamond encloses a flower of four petals with a single dot at its center and a short horizontal gold stroke on either side of the diamond. Print the following nine lines exactly as in <Picture 1>, from top to bottom, retaining character size, spacing, case, punctuation and units. Between the second and third lines is a golden sun above fine terraced tea fields with a flowering osmanthus sprig, leaf veins and tiny stamens. The last line is a small gold lot code. The quotation marks are delimiters.\n\"桂花乌龙\"\n\"OSMANTHUS OOLONG\"\n\"金桂入茶，花香清甜\"\n\"配料：乌龙茶、桂花\"\n\"避光密封，置于阴凉干燥处\"\n\"Oolong tea & osmanthus\"\n\"Keep sealed in a cool, dry place.\"\n\"净含量 24 g（3 g × 8 袋）\"\n\"LOT G07 / 02\"\nAs the hand turns the box, the front narrows toward screen left and the right panel comes into view. Preserve the source reflections and foreshortening. As the hand leaves, show the right face according to <Picture 2>. Keep its ten printed lines in this order:\n\"冲泡指南\"\n\"BREWING GUIDE\"\n\"01　投茶 3 g\"\n\"One tea bag\"\n\"02　注水 200 mL\"\n\"Water at 90°C\"\n\"03　静置 2 分钟\"\n\"Steep for 2 min\"\n\"可根据口味调整时间\"\n\"Adjust to taste.\"\nStep 01 has a golden tea sachet and tag. Step 02 shows a pouring kettle with two separate drops below its spout. Step 03 shows a round timer with fine tick marks and one hand pointing diagonally up to the right. Keep the gold separators, two orange blossoms and leaves at the bottom. All marks are ink on the box, confined to the visible surfaces. No captions or overlays.\n\noverall_soundscape:\nPreserve the silent source.\n\nnon_diegetic_music:\nNone.",
+    768
+   ],
+   "widgets_values_named": {
+    "prompt": "subject_definitions:\n<Subject 1>: a single rectangular deep green osmanthus oolong tea box. <Picture 1> shows its front face and the scene. <Picture 2> shows only the narrow right face of the very same box.\n\nsummary:\n[reference generation] Restore the existing continuous five-second product shot of <Subject 1> on the wooden table. Match the original framing, camera push, hand, movement, shadows and focus at each frame.\n\nretention_analysis:\n<Picture 1> supplies the tea box front, subtle paper fibers, embossed gold flower, miniature tea garden, blossoms, typography, white cup at left and warm window light. <Picture 2> supplies the right panel only. Keep both panels firmly attached along the real folding edge. Retain every occlusion from the video. Each printed line follows its own face in perspective.\n\ndetailed_description:\nInitially the front faces the camera. A thin gold diamond encloses a flower of four petals with a single dot at its center and a short horizontal gold stroke on either side of the diamond. Print the following nine lines exactly as in <Picture 1>, from top to bottom, retaining character size, spacing, case, punctuation and units. Between the second and third lines is a golden sun above fine terraced tea fields with a flowering osmanthus sprig, leaf veins and tiny stamens. The last line is a small gold lot code. The quotation marks are delimiters.\n\"桂花乌龙\"\n\"OSMANTHUS OOLONG\"\n\"金桂入茶，花香清甜\"\n\"配料：乌龙茶、桂花\"\n\"避光密封，置于阴凉干燥处\"\n\"Oolong tea & osmanthus\"\n\"Keep sealed in a cool, dry place.\"\n\"净含量 24 g（3 g × 8 袋）\"\n\"LOT G07 / 02\"\nAs the hand turns the box, the front narrows toward screen left and the right panel comes into view. Preserve the source reflections and foreshortening. As the hand leaves, show the right face according to <Picture 2>. Keep its ten printed lines in this order:\n\"冲泡指南\"\n\"BREWING GUIDE\"\n\"01　投茶 3 g\"\n\"One tea bag\"\n\"02　注水 200 mL\"\n\"Water at 90°C\"\n\"03　静置 2 分钟\"\n\"Steep for 2 min\"\n\"可根据口味调整时间\"\n\"Adjust to taste.\"\nStep 01 has a golden tea sachet and tag. Step 02 shows a pouring kettle with two separate drops below its spout. Step 03 shows a round timer with fine tick marks and one hand pointing diagonally up to the right. Keep the gold separators, two orange blossoms and leaves at the bottom. All marks are ink on the box, confined to the visible surfaces. No captions or overlays.\n\noverall_soundscape:\nPreserve the silent source.\n\nnon_diegetic_music:\nNone.",
+    "short_edge": 768
+   },
+   "color": "#303f58",
+   "bgcolor": "#202f44"
+  },
+  {
+   "id": 11,
+   "type": "TaoMateVSRSampling",
+   "pos": [
+    3266,
+    115
+   ],
+   "size": [
+    366,
+    250
+   ],
+   "order": 15,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 29
+    },
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "link": 12
+    },
+    {
+     "name": "steps",
+     "type": "INT",
+     "link": null,
+     "widget": {
+      "name": "steps"
+     }
+    },
+    {
+     "name": "sigma",
+     "type": "FLOAT",
+     "link": null,
+     "widget": {
+      "name": "sigma"
+     }
+    },
+    {
+     "name": "seed",
+     "type": "INT",
+     "link": null,
+     "widget": {
+      "name": "seed"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "slot_index": 0,
+     "links": [
+      13
+     ]
+    },
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "slot_index": 1,
+     "links": [
+      19
+     ]
+    },
+    {
+     "name": "noise",
+     "type": "NOISE",
+     "slot_index": 2,
+     "links": [
+      15
+     ]
+    },
+    {
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "slot_index": 3,
+     "links": [
+      18
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "TaoMateVSRSampling"
+   },
+   "title": "샘플링 (2스텝 · σ0.5 · 시드)",
+   "widgets_values": [
+    2,
+    0.5,
+    42,
+    "fixed"
+   ],
+   "widgets_values_named": {
+    "steps": 2,
+    "sigma": 0.5,
+    "seed": 42,
+    "control_after_generate": "fixed"
+   },
+   "color": "#483858",
+   "bgcolor": "#31273d"
+  },
+  {
+   "id": 12,
+   "type": "BasicGuider",
+   "pos": [
+    3266,
+    488
+   ],
+   "size": [
+    366,
+    105
+   ],
+   "order": 16,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 13
+    },
+    {
+     "name": "conditioning",
+     "type": "CONDITIONING",
+     "link": 14
+    }
+   ],
+   "outputs": [
+    {
+     "name": "GUIDER",
+     "type": "GUIDER",
+     "slot_index": 0,
+     "links": [
+      16
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "BasicGuider",
+    "cnr_id": "comfy-core",
+    "ver": "0.49.0"
+   },
+   "title": "가이더",
+   "widgets_values": [],
+   "widgets_values_named": {},
+   "color": "#483858",
+   "bgcolor": "#31273d"
+  },
+  {
+   "id": 13,
+   "type": "KSamplerSelect",
+   "pos": [
+    3266,
+    713
+   ],
+   "size": [
+    366,
+    88
+   ],
+   "order": 17,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "sampler_name",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "sampler_name"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "SAMPLER",
+     "type": "SAMPLER",
+     "slot_index": 0,
+     "links": [
+      17
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "KSamplerSelect",
+    "cnr_id": "comfy-core",
+    "ver": "0.49.0"
+   },
+   "title": "샘플러 (euler)",
+   "widgets_values": [
+    "euler"
+   ],
+   "widgets_values_named": {
+    "sampler_name": "euler"
+   },
+   "color": "#483858",
+   "bgcolor": "#31273d"
+  },
+  {
+   "id": 14,
+   "type": "SamplerCustomAdvanced",
+   "pos": [
+    3266,
+    962
+   ],
+   "size": [
+    366,
+    284
+   ],
+   "order": 18,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "noise",
+     "type": "NOISE",
+     "link": 15
+    },
+    {
+     "name": "guider",
+     "type": "GUIDER",
+     "link": 16
+    },
+    {
+     "name": "sampler",
+     "type": "SAMPLER",
+     "link": 17
+    },
+    {
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "link": 18
+    },
+    {
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 19
+    }
+   ],
+   "outputs": [
+    {
+     "name": "output",
+     "type": "LATENT",
+     "slot_index": 0,
+     "links": [
+      20
+     ]
+    },
+    {
+     "name": "denoised_output",
+     "type": "LATENT",
+     "slot_index": 1,
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SamplerCustomAdvanced",
+    "cnr_id": "comfy-core",
+    "ver": "0.49.0"
+   },
+   "title": "다시 그리기 (2스텝)",
+   "widgets_values": [],
+   "widgets_values_named": {},
+   "color": "#483858",
+   "bgcolor": "#31273d"
+  },
+  {
+   "id": 15,
+   "type": "VAEDecode",
+   "pos": [
+    3742,
+    115
+   ],
+   "size": [
+    450,
+    100
+   ],
+   "order": 19,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "link": 20
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 21
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "slot_index": 0,
+     "links": [
+      22
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAEDecode",
+    "cnr_id": "comfy-core",
+    "ver": "0.49.0"
+   },
+   "title": "영상 VAE 디코딩",
+   "widgets_values": [],
+   "widgets_values_named": {},
+   "color": "#22483b",
+   "bgcolor": "#1c322b"
+  },
+  {
+   "id": 16,
+   "type": "TaoMateVSRFinish",
+   "pos": [
+    3742,
+    315
+   ],
+   "size": [
+    450,
+    105
+   ],
+   "order": 20,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "link": 22
+    },
+    {
+     "name": "info",
+     "type": "TAOMATE_VIDEO_INFO",
+     "link": 23
+    }
+   ],
+   "outputs": [
+    {
+     "name": "VIDEO",
+     "type": "VIDEO",
+     "slot_index": 0,
+     "links": [
+      24
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "TaoMateVSRFinish"
+   },
+   "title": "화면비·원래 소리 되돌리기",
+   "widgets_values": [],
+   "widgets_values_named": {},
+   "color": "#22483b",
+   "bgcolor": "#1c322b"
+  },
+  {
+   "id": 17,
+   "type": "SaveVideo",
+   "pos": [
+    3742,
+    520
+   ],
+   "size": [
+    450,
+    726
+   ],
+   "order": 21,
+   "mode": 0,
+   "flags": {},
+   "inputs": [
+    {
+     "name": "video",
+     "type": "VIDEO",
+     "link": 24
+    },
+    {
+     "name": "filename_prefix",
+     "type": "STRING",
+     "link": null,
+     "widget": {
+      "name": "filename_prefix"
+     }
+    },
+    {
+     "name": "format",
+     "type": "COMFY_DYNAMICCOMBO_V3",
+     "link": null,
+     "widget": {
+      "name": "format"
+     }
+    },
+    {
+     "name": "format.codec",
+     "type": "COMFY_DYNAMICCOMBO_V3",
+     "link": null,
+     "widget": {
+      "name": "format.codec"
+     }
+    },
+    {
+     "name": "format.codec.encoding",
+     "type": "COMFY_DYNAMICCOMBO_V3",
+     "link": null,
+     "shape": 7,
+     "widget": {
+      "name": "format.codec.encoding"
+     }
+    },
+    {
+     "name": "format.codec.encoding.crf",
+     "type": "FLOAT",
+     "link": null,
+     "widget": {
+      "name": "format.codec.encoding.crf"
+     }
+    },
+    {
+     "name": "codec",
+     "type": "COMFY_DYNAMICCOMBO_V3",
+     "link": null,
+     "shape": 7,
+     "widget": {
+      "name": "codec"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "video",
+     "type": "VIDEO",
+     "slot_index": 0,
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SaveVideo",
+    "cnr_id": "comfy-core",
+    "ver": "0.49.0"
+   },
+   "title": "⑤ 저장 (filename_prefix = 폴더/파일명)",
+   "widgets_values": [
+    "TaoMate/차상자_2K",
+    "mp4",
+    "h264",
+    "re-encode",
+    12.0,
+    "auto"
+   ],
+   "widgets_values_named": {
+    "filename_prefix": "TaoMate/차상자_2K",
+    "format": "mp4",
+    "format.codec": "h264",
+    "format.codec.encoding": "re-encode",
+    "format.codec.encoding.crf": 12.0,
+    "codec": "auto"
+   },
+   "color": "#22483b",
+   "bgcolor": "#1c322b"
+  },
+  {
+   "id": 18,
+   "type": "Note",
+   "title": "메모 · 사진 켜고 끄기",
+   "pos": [
+    832,
+    1080
+   ],
+   "size": [
+    794,
+    166
+   ],
+   "flags": {},
+   "order": 22,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {},
+   "widgets_values": [
+    "영상 1개 + 제품 사진을 넣어요.\n- 제품 사진 1·2: 글자가 잘 보이는 정면·옆면 사진. 폰으로 직접, 30~40cm에서 반사 없이.\n- 사진을 안 쓰려면 그 칸을 클릭하고 Ctrl+B(건너뛰기). 다시 쓰려면 Ctrl+B.\n- HD 첫 프레임: 영상 첫 장면과 같은 구도의 고화질 사진이 있을 때만 Ctrl+B로 켜기."
+   ],
+   "color": "#394451",
+   "bgcolor": "#27323e"
+  },
+  {
+   "id": 19,
+   "type": "Note",
+   "title": "메모 · 배율과 프롬프트",
+   "pos": [
+    1730,
+    1080
+   ],
+   "size": [
+    870,
+    166
+   ],
+   "flags": {},
+   "order": 23,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {},
+   "widgets_values": [
+    "3 = 480p를 3배(2560×1440)로. 2 = 2배(1708×960).\n프롬프트에는 라벨에 적힌 글자를 \"따옴표\" 안에 한 줄씩 그대로 적어요.\n<Picture 1>, <Picture 2>는 켜 둔 제품 사진 순서. HD 첫 프레임은 번호 없음.\n장면이 바뀌면 프롬프트도 그 장면에 맞게 바꾸기."
+   ],
+   "color": "#394451",
+   "bgcolor": "#27323e"
+  },
+  {
+   "id": 20,
+   "type": "Note",
+   "title": "메모 · 모델과 샘플링",
+   "pos": [
+    2710,
+    1080
+   ],
+   "size": [
+    445,
+    166
+   ],
+   "flags": {},
+   "order": 24,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {},
+   "widgets_values": [
+    "RefVSR LoRA는 H3 Ref2VA INT8 본체와 같이 써요(강도 1.0).\n그래픽 메모리 16GB: 텍스트 인코더 nvfp4_awq. 24GB 이상이면 int8_convrot도 됨.\nsol-attn은 30·40·50 시리즈 공통. 2스텝, 시작 σ 0.5, 시드 42."
+   ],
+   "color": "#394451",
+   "bgcolor": "#27323e"
+  },
+  {
+   "id": 26,
+   "type": "MarkdownNote",
+   "title": "먼저 읽기 · 너무바쁜베짱이 배포판",
+   "pos": [
+    20,
+    18
+   ],
+   "size": [
+    740,
+    900
+   ],
+   "flags": {},
+   "order": 22,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {},
+   "widgets_values": [
+    "## TaoMate-RefVSR · 먼저 읽기\n480p 영상 + 제품 사진 → **2K**, 라벨 글자 복원\n\n### 1. 커스텀 노드 (1Kynx판)\n[**ComfyUI-TaoMate-RefVSR** (GitHub)](https://github.com/1Kynx/ComfyUI-TaoMate-RefVSR)\n\n초록 **Code** 버튼 → **Download ZIP** → 압축 풀어서 `ComfyUI/custom_nodes/` 안에 넣고 → 컴피 재시작\n\n※ 매니저에서 'TaoMate' 검색하면 나오는 같은 이름 노드는 다른 판(별도 파이썬 필요)\n\n### 2. 모델 6개\n컴피 앱이면 **Download all** 버튼으로 자동. 수동이면 아래 링크를 눌러 받고 `ComfyUI/models/` 안 폴더에 넣기\n\n- [minimax_h3_ref2va_pruned_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors) → `diffusion_models/`\n- [qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors) → `text_encoders/`\n- [minimax_h3_video_vae_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_int8_convrot.safetensors) → `vae/`\n- [minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors) → `vae/`\n- [TaoMate-RefVSR-1550-raw-PCA-r16.safetensors](https://huggingface.co/Denoche/ComfyUI-TaoMate-RefVSR/resolve/main/TaoMate-RefVSR-1550-raw-PCA-r16.safetensors) → `loras/`\n- [TaoMate-RefVSR-upsampler.safetensors](https://huggingface.co/Denoche/ComfyUI-TaoMate-RefVSR/resolve/main/TaoMate-RefVSR-upsampler.safetensors) → `latent_upscale_models/`\n\n### 3. 예제 파일\n[제작팀 차 상자 예제 zip](https://raw.githubusercontent.com/TaoLiveAIGC/TaoMate-RefVSR/demo/examples/tea-1550/Tea-1550-ComfyUI.zip) → 풀어서 `ComfyUI/input/` 에\n\n### 4. 순서\n① 영상 → ② 제품 사진 → ③ 배율 → ④ 프롬프트(라벨 글자를 \"따옴표\" 안에) → ⑤ 저장 이름 → **Run**\n\n### 실측\n- RTX 3090 24GB: 5초 2K **7~8분**, 22GB\n- RTX 4070 Ti SUPER 16GB: 약 **5분**, 15GB\n\n### 라이선스\n제작팀 답변(12-22): MiniMax H3 커뮤니티 라이선스를 그대로 따름, 추가 상업 제한 없음. 공개할 땐 AI 생성 표시."
+   ],
+   "color": "#2a3a12",
+   "bgcolor": "#3a4f18"
+  }
+ ],
+ "links": [
+  [
+   1,
+   1,
+   0,
+   4,
+   0,
+   "VIDEO"
+  ],
+  [
+   2,
+   2,
+   0,
+   4,
+   1,
+   "VAE"
+  ],
+  [
+   3,
+   3,
+   0,
+   4,
+   2,
+   "VAE"
+  ],
+  [
+   4,
+   5,
+   0,
+   6,
+   0,
+   "LATENT_UPSCALE_MODEL"
+  ],
+  [
+   5,
+   4,
+   0,
+   6,
+   1,
+   "LATENT"
+  ],
+  [
+   6,
+   4,
+   1,
+   6,
+   2,
+   "INT"
+  ],
+  [
+   7,
+   4,
+   2,
+   6,
+   3,
+   "INT"
+  ],
+  [
+   8,
+   7,
+   0,
+   8,
+   0,
+   "CLIP"
+  ],
+  [
+   9,
+   2,
+   0,
+   8,
+   1,
+   "VAE"
+  ],
+  [
+   10,
+   9,
+   0,
+   10,
+   0,
+   "MODEL"
+  ],
+  [
+   11,
+   10,
+   0,
+   24,
+   0,
+   "MODEL"
+  ],
+  [
+   12,
+   6,
+   0,
+   11,
+   1,
+   "LATENT"
+  ],
+  [
+   13,
+   11,
+   0,
+   12,
+   0,
+   "MODEL"
+  ],
+  [
+   14,
+   8,
+   0,
+   12,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   15,
+   11,
+   2,
+   14,
+   0,
+   "NOISE"
+  ],
+  [
+   16,
+   12,
+   0,
+   14,
+   1,
+   "GUIDER"
+  ],
+  [
+   17,
+   13,
+   0,
+   14,
+   2,
+   "SAMPLER"
+  ],
+  [
+   18,
+   11,
+   3,
+   14,
+   3,
+   "SIGMAS"
+  ],
+  [
+   19,
+   11,
+   1,
+   14,
+   4,
+   "LATENT"
+  ],
+  [
+   20,
+   14,
+   0,
+   15,
+   0,
+   "LATENT"
+  ],
+  [
+   21,
+   2,
+   0,
+   15,
+   1,
+   "VAE"
+  ],
+  [
+   22,
+   15,
+   0,
+   16,
+   0,
+   "IMAGE"
+  ],
+  [
+   23,
+   4,
+   3,
+   16,
+   1,
+   "TAOMATE_VIDEO_INFO"
+  ],
+  [
+   24,
+   16,
+   0,
+   17,
+   0,
+   "VIDEO"
+  ],
+  [
+   25,
+   21,
+   0,
+   8,
+   3,
+   "IMAGE"
+  ],
+  [
+   26,
+   22,
+   0,
+   8,
+   4,
+   "IMAGE"
+  ],
+  [
+   27,
+   23,
+   0,
+   4,
+   6,
+   "IMAGE"
+  ],
+  [
+   28,
+   24,
+   0,
+   25,
+   0,
+   "MODEL"
+  ],
+  [
+   29,
+   25,
+   0,
+   11,
+   0,
+   "MODEL"
+  ]
+ ],
+ "groups": [
+  {
+   "id": 1,
+   "title": "01 / 영상과 제품 사진",
+   "bounding": [
+    800,
+    18,
+    858,
+    1260
+   ],
+   "color": "#377c7e",
+   "font_size": 24,
+   "flags": {}
+  },
+  {
+   "id": 2,
+   "title": "02 / 모델 불러오기 · 키우기 · 프롬프트",
+   "bounding": [
+    1698,
+    18,
+    934,
+    1260
+   ],
+   "color": "#557aaa",
+   "font_size": 24,
+   "flags": {}
+  },
+  {
+   "id": 3,
+   "title": "03 / 본체 · LoRA · 어텐션",
+   "bounding": [
+    2678,
+    18,
+    509,
+    1260
+   ],
+   "color": "#86639a",
+   "font_size": 24,
+   "flags": {}
+  },
+  {
+   "id": 4,
+   "title": "04 / 샘플링 (2스텝)",
+   "bounding": [
+    3234,
+    18,
+    430,
+    1260
+   ],
+   "color": "#826493",
+   "font_size": 24,
+   "flags": {}
+  },
+  {
+   "id": 5,
+   "title": "05 / 디코딩과 저장",
+   "bounding": [
+    3710,
+    18,
+    514,
+    1260
+   ],
+   "color": "#418169",
+   "font_size": 24,
+   "flags": {}
+  }
+ ],
+ "config": {},
+ "extra": {
+  "ds": {
+   "scale": 0.4,
+   "offset": [
+    185,
+    188
+   ]
+  },
+  "frontendVersion": "1.61.21",
+  "2bz": "TaoMate-RefVSR KR release 2026-12-22"
+ },
+ "version": 0.4
+}
