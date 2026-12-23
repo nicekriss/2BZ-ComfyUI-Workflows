@@ -4,7 +4,7 @@
 
 English users: open **2BZ_FastH3_USDU_EN.json** from the ZIP, then use its clickable model-download note. [English setup guide](FastH3-USDU/START-HERE-en.md).
 
-## TaoMate-RefVSR — 미니맥스 H3 영상 2K + 제품 사진 글자 복원
+## TaoMate-RefVSR — 미니맥스 H3 영상 2K + 영상 속 제품 글자 복원
 
 480p로 뽑은 H3 영상과 제품 사진을 넣으면 2K로 올리면서 라벨 글자·로고·숫자를 사진대로 되살립니다(1Kynx판 노드, 2스텝).
 
