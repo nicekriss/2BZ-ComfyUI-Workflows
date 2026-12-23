@@ -4,6 +4,16 @@
 
 English users: open **2BZ_FastH3_USDU_EN.json** from the ZIP, then use its clickable model-download note. [English setup guide](FastH3-USDU/START-HERE-en.md).
 
+## TaoMate-RefVSR — 미니맥스 H3 영상 2K + 제품 사진 글자 복원
+
+480p로 뽑은 H3 영상과 제품 사진을 넣으면 2K로 올리면서 라벨 글자·로고·숫자를 사진대로 되살립니다(1Kynx판 노드, 2스텝).
+
+**[TaoMate-RefVSR 워크플로 (JSON)](https://raw.githubusercontent.com/nicekriss/2BZ-ComfyUI-Workflows/main/TaoMate-RefVSR/2BZ_TaoMate-RefVSR_KR.json)** · [사용 안내 · 모델 링크](TaoMate-RefVSR/README.md)
+
+- 필요: ComfyUI 0.46.0 이상, 커스텀 노드 [ComfyUI-TaoMate-RefVSR (1Kynx)](https://github.com/1Kynx/ComfyUI-TaoMate-RefVSR), 모델 6개 약 42GB
+- 확인한 환경: RTX 3090 24GB(5초 2K 7~8분, 22.2GB) · RTX 4070 Ti SUPER 16GB(약 5분, 15.1GB)
+- 라이선스: MiniMax H3 커뮤니티 라이선스(제작팀 확인: 추가 상업 제한 없음), 공개 시 AI 생성 표시
+
 ## Ideogram 4.6 · FLUX 3 Klein — BBox로 자리 지정 + Snapback 이어 고치기
 
 ComfyUI 기본 노드 `Create Bounding Boxes`로 사람·물건·글자가 들어갈 자리를 정해서 그립니다. Ideogram 4.6은 얼굴 사진까지 넣어 정한 칸에 그 사람을 넣고, 같은 BBox를 FLUX 3 Klein에도 씁니다. 편집을 여러 번 이어 할 때 안 고친 곳을 원본 그대로 두는 Snapback 판(Klein·Qwen-Image 2.1)도 같이 넣었습니다.
