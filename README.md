@@ -4,6 +4,16 @@
 
 English users: open **2BZ_FastH3_USDU_EN.json** from the ZIP, then use its clickable model-download note. [English setup guide](FastH3-USDU/START-HERE-en.md).
 
+## Comfy Tatami — 사진이나 글로 3D 재질 맵 5장
+
+재질 사진 한 장이나 영어 문장을 넣으면 기본색·노멀·높이·거칠기·AO 맵을 만들어 블렌더 같은 3D 프로그램에 바로 입힐 수 있습니다.
+
+**[사진으로 만들기 (JSON)](https://raw.githubusercontent.com/nicekriss/2BZ-ComfyUI-Workflows/main/Tatami/2BZ_Tatami_Photo_to_PBR_KR.json)** · [글로 만들기 (JSON)](https://raw.githubusercontent.com/nicekriss/2BZ-ComfyUI-Workflows/main/Tatami/2BZ_Tatami_Text_to_PBR_KR.json) · [사용 안내 · 모델 링크](Tatami/README.md)
+
+- 필요: ComfyUI 0.49 이상, 커스텀 노드 없음, 모델 12개 약 30GB(글판은 3개 약 49GB 추가)
+- 확인한 환경: RTX 3090 24GB (사진판 약 1분 40초, 글판 약 3분 15초)
+- 모델 라이선스: Tatami는 Apache 2.0, 글판의 H3 Image는 MiniMax 커뮤니티 라이선스
+
 ## TaoMate-RefVSR — 미니맥스 H3 영상 2K + 영상 속 제품 글자 복원
 
 480p로 뽑은 H3 영상과 제품 사진을 넣으면 2K로 올리면서 라벨 글자·로고·숫자를 사진대로 되살립니다(1Kynx판 노드, 2스텝).
