@@ -4,6 +4,16 @@
 
 English users: open **2BZ_FastH3_USDU_EN.json** from the ZIP, then use its clickable model-download note. [English setup guide](FastH3-USDU/START-HERE-en.md).
 
+## Qwen-Image 2.1 얼굴 교체 — 사진 한 장으로 얼굴과 머리 모양 바꾸기
+
+바꿀 장면과 넣을 얼굴을 한 장씩 넣으면 옷·포즈·표정·조명은 두고 얼굴과 머리 모양을 바꿉니다. 스위치를 끄면 얼굴만 바꿉니다. 지시는 한글로 적혀 있습니다.
+
+**[워크플로 다운로드 (JSON)](https://raw.githubusercontent.com/nicekriss/2BZ-ComfyUI-Workflows/main/Qwen-Image-2.1/face_swap/2BZ_Qwen21_FaceSwap.json)** · [사용 안내 · 모델 링크](Qwen-Image-2.1/face_swap/README.md)
+
+- 필요: ComfyUI 0.49 이상, 커스텀 노드 없음, 모델 5개 약 16GB
+- 확인한 환경: RTX 3090 24GB(한 장 15~18초) · RTX 4070 Ti SUPER 16GB(약 20초)
+- 모델 라이선스: Qwen Research License(연구·평가용)
+
 ## Comfy Tatami — 사진이나 글로 3D 재질 맵 5장
 
 재질 사진 한 장이나 영어 문장을 넣으면 기본색·노멀·높이·거칠기·AO 맵을 만들어 블렌더 같은 3D 프로그램에 바로 입힐 수 있습니다.
@@ -114,7 +124,7 @@ Qwen-Image 2.1 리뷰에서 쓴 워크플로 3종입니다. 커스텀 노드 없
 - 02 Image Edit: 이미지 편집, 레퍼런스 최대 10장
 - 03 Upscale 2K: 편집 모드를 업스케일러로 써서 0.3MP → 2K
 - 확인한 환경: RTX 3090 24GB, RTX 4070 Ti SUPER 16GB (int8 convrot 모델 세트)
-- ⚠ 모델은 Qwen Research License(연구·평가용)입니다. 협찬·외주·판매용 등 상업 작업에는 아직 쓰지 마세요. [자세히](Qwen-Image-2.1/README.md#-라이선스-상업-이용-주의)
+- ⚠ 모델은 Qwen Research License(연구·평가용)입니다. 협찬·외주·판매용 등 상업 작업에 모델을 쓰려면 Qwen에 먼저 허락을 받으세요. [자세히](Qwen-Image-2.1/README.md#-라이선스-상업-이용-주의)
 
 ## YuE2 Music
 
