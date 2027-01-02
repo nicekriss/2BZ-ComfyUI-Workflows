@@ -1,0 +1,1362 @@
+{
+ "id": "2bz-qwen21-faceswap-01",
+ "revision": 0,
+ "last_node_id": 63,
+ "last_link_id": 25,
+ "nodes": [
+  {
+   "id": 11,
+   "type": "LoadImage",
+   "pos": [
+    0,
+    60
+   ],
+   "size": [
+    400,
+    460
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      5
+     ]
+    },
+    {
+     "name": "MASK",
+     "type": "MASK",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadImage"
+   },
+   "widgets_values": [
+    "faceswap_sample_scene.png",
+    "image"
+   ],
+   "title": "1번 사진 — 바꿀 장면",
+   "color": "#322",
+   "bgcolor": "#533"
+  },
+  {
+   "id": 12,
+   "type": "LoadImage",
+   "pos": [
+    0,
+    580
+   ],
+   "size": [
+    400,
+    460
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      6
+     ]
+    },
+    {
+     "name": "MASK",
+     "type": "MASK",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadImage"
+   },
+   "widgets_values": [
+    "faceswap_sample_face.png",
+    "image"
+   ],
+   "title": "2번 사진 — 넣을 얼굴 (정면, 얼굴 크게)",
+   "color": "#322",
+   "bgcolor": "#533"
+  },
+  {
+   "id": 20,
+   "type": "PrimitiveBoolean",
+   "pos": [
+    480,
+    60
+   ],
+   "size": [
+    560,
+    70
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "BOOLEAN",
+     "type": "BOOLEAN",
+     "links": [
+      7
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PrimitiveBoolean"
+   },
+   "widgets_values": [
+    true
+   ],
+   "title": "☑ 머리 모양까지 바꾸기 (끄면 얼굴만)",
+   "color": "#223",
+   "bgcolor": "#335"
+  },
+  {
+   "id": 21,
+   "type": "PrimitiveStringMultiline",
+   "pos": [
+    480,
+    190
+   ],
+   "size": [
+    560,
+    250
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "STRING",
+     "type": "STRING",
+     "links": [
+      9
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PrimitiveStringMultiline"
+   },
+   "widgets_values": [
+    "<image1>에 있는 남자의 얼굴과 머리 모양을 <image2>의 얼굴과 머리 모양으로 바꿔 줘. <image1>의 옷, 포즈, 표정, 조명, 배경은 그대로 유지해 줘."
+   ],
+   "title": "머리까지 바꿀 때 쓰는 글",
+   "color": "#432",
+   "bgcolor": "#653"
+  },
+  {
+   "id": 22,
+   "type": "PrimitiveStringMultiline",
+   "pos": [
+    480,
+    500
+   ],
+   "size": [
+    560,
+    250
+   ],
+   "flags": {},
+   "order": 4,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "STRING",
+     "type": "STRING",
+     "links": [
+      8
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PrimitiveStringMultiline"
+   },
+   "widgets_values": [
+    "<image1>에 있는 남자의 얼굴을 <image2>의 얼굴로 바꿔 줘. <image1>의 머리 모양, 옷, 포즈, 표정, 조명, 배경은 그대로 유지해 줘."
+   ],
+   "title": "얼굴만 바꿀 때 쓰는 글",
+   "color": "#432",
+   "bgcolor": "#653"
+  },
+  {
+   "id": 23,
+   "type": "PrimitiveInt",
+   "pos": [
+    480,
+    810
+   ],
+   "size": [
+    560,
+    110
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "INT",
+     "type": "INT",
+     "links": [
+      15
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PrimitiveInt"
+   },
+   "widgets_values": [
+    1,
+    "fixed"
+   ],
+   "title": "시드 — 마음에 안 들면 숫자를 바꾸기",
+   "color": "#223",
+   "bgcolor": "#335"
+  },
+  {
+   "id": 31,
+   "type": "SaveImage",
+   "pos": [
+    1120,
+    60
+   ],
+   "size": [
+    760,
+    980
+   ],
+   "flags": {},
+   "order": 6,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "link": 1
+    }
+   ],
+   "outputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SaveImage"
+   },
+   "widgets_values": [
+    "faceswap/result"
+   ],
+   "title": "결과 저장",
+   "color": "#232",
+   "bgcolor": "#353"
+  },
+  {
+   "id": 41,
+   "type": "UNETLoader",
+   "pos": [
+    20,
+    1210
+   ],
+   "size": [
+    300,
+    100
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 7,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      2
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "UNETLoader",
+    "models": [
+     {
+      "name": "qwen_image_2.1_turbo_int8_convrot.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/diffusion_models/qwen_image_2.1_turbo_int8_convrot.safetensors",
+      "directory": "diffusion_models"
+     }
+    ]
+   },
+   "widgets_values": [
+    "qwen_image_2.1_turbo_int8_convrot.safetensors",
+    "default"
+   ],
+   "title": "본체 (터보)",
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 42,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    20,
+    1256
+   ],
+   "size": [
+    300,
+    100
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 8,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 2
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      3
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoraLoaderModelOnly",
+    "models": [
+     {
+      "name": "Q2.1_Quality_lora.safetensors",
+      "url": "https://huggingface.co/Mayradai/Qwen2.1_quality_lora/resolve/main/Q2.1_Quality_lora.safetensors",
+      "directory": "loras"
+     }
+    ]
+   },
+   "widgets_values": [
+    "Q2.1_Quality_lora.safetensors",
+    1.0
+   ],
+   "title": "Quality LoRA 1.0",
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 43,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    20,
+    1302
+   ],
+   "size": [
+    300,
+    100
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 9,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 3
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      4
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoraLoaderModelOnly",
+    "models": [
+     {
+      "name": "Q2.1_id_lora.safetensors",
+      "url": "https://huggingface.co/Mayradai/Qwen2.1_quality_lora/resolve/main/Q2.1_id_lora.safetensors",
+      "directory": "loras"
+     }
+    ]
+   },
+   "widgets_values": [
+    "Q2.1_id_lora.safetensors",
+    0.6
+   ],
+   "title": "ID LoRA 0.6",
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 44,
+   "type": "QwenImage21Cache",
+   "pos": [
+    20,
+    1348
+   ],
+   "size": [
+    300,
+    100
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 10,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 4
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      16
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "QwenImage21Cache"
+   },
+   "widgets_values": [
+    "auto",
+    "default"
+   ],
+   "title": "캐시",
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 45,
+   "type": "CLIPLoader",
+   "pos": [
+    450,
+    1210
+   ],
+   "size": [
+    300,
+    100
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 11,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "CLIP",
+     "type": "CLIP",
+     "links": [
+      10
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CLIPLoader",
+    "models": [
+     {
+      "name": "qwen3vl_8b_int8_convrot.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+      "directory": "text_encoders"
+     }
+    ]
+   },
+   "widgets_values": [
+    "qwen3vl_8b_int8_convrot.safetensors",
+    "qwen_image",
+    "default"
+   ],
+   "title": "텍스트 인코더",
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 46,
+   "type": "VAELoader",
+   "pos": [
+    450,
+    1256
+   ],
+   "size": [
+    300,
+    100
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 12,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "VAE",
+     "type": "VAE",
+     "links": [
+      14,
+      25
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAELoader",
+    "models": [
+     {
+      "name": "qwen_image_2.1_vae_bf16.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/vae/qwen_image_2.1_vae_bf16.safetensors",
+      "directory": "vae"
+     }
+    ]
+   },
+   "widgets_values": [
+    "qwen_image_2.1_vae_bf16.safetensors"
+   ],
+   "title": "VAE",
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 51,
+   "type": "ImageScaleToTotalPixels",
+   "pos": [
+    450,
+    1302
+   ],
+   "size": [
+    300,
+    100
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 13,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "image",
+     "type": "IMAGE",
+     "link": 5
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      12
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "ImageScaleToTotalPixels"
+   },
+   "widgets_values": [
+    "lanczos",
+    1.0,
+    32
+   ],
+   "title": "장면 100만 화소로",
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 52,
+   "type": "ImageScaleToTotalPixels",
+   "pos": [
+    450,
+    1348
+   ],
+   "size": [
+    300,
+    100
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 14,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "image",
+     "type": "IMAGE",
+     "link": 6
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      13
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "ImageScaleToTotalPixels"
+   },
+   "widgets_values": [
+    "lanczos",
+    1.0,
+    32
+   ],
+   "title": "얼굴 100만 화소로",
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 53,
+   "type": "ComfySwitchNode",
+   "pos": [
+    880,
+    1210
+   ],
+   "size": [
+    300,
+    100
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 15,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "switch",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "switch"
+     },
+     "link": 7
+    },
+    {
+     "name": "on_false",
+     "type": "*",
+     "link": 8
+    },
+    {
+     "name": "on_true",
+     "type": "*",
+     "link": 9
+    }
+   ],
+   "outputs": [
+    {
+     "name": "output",
+     "type": "COMFY_MATCHTYPE_V3",
+     "links": [
+      11
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "ComfySwitchNode"
+   },
+   "widgets_values": [
+    0
+   ],
+   "title": "글 고르기",
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 54,
+   "type": "TextEncodeQwenImage21",
+   "pos": [
+    880,
+    1256
+   ],
+   "size": [
+    300,
+    100
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 16,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 10
+    },
+    {
+     "name": "prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "prompt"
+     },
+     "link": 11
+    },
+    {
+     "name": "images.image_1",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": 12
+    },
+    {
+     "name": "images.image_2",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": 13
+    },
+    {
+     "name": "images.image_3",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 14
+    }
+   ],
+   "outputs": [
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "links": [
+      17
+     ]
+    },
+    {
+     "name": "negative",
+     "type": "CONDITIONING",
+     "links": [
+      18
+     ]
+    },
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "links": [
+      23
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "TextEncodeQwenImage21"
+   },
+   "widgets_values": [
+    "",
+    "",
+    0
+   ],
+   "title": "사진 + 글 읽기",
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 55,
+   "type": "RandomNoise",
+   "pos": [
+    880,
+    1302
+   ],
+   "size": [
+    300,
+    100
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 17,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise_seed",
+     "type": "INT",
+     "widget": {
+      "name": "noise_seed"
+     },
+     "link": 15
+    }
+   ],
+   "outputs": [
+    {
+     "name": "NOISE",
+     "type": "NOISE",
+     "links": [
+      19
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "RandomNoise"
+   },
+   "widgets_values": [
+    0,
+    "fixed"
+   ],
+   "title": "노이즈",
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 56,
+   "type": "KSamplerSelect",
+   "pos": [
+    880,
+    1348
+   ],
+   "size": [
+    300,
+    100
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 18,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "SAMPLER",
+     "type": "SAMPLER",
+     "links": [
+      21
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "KSamplerSelect"
+   },
+   "widgets_values": [
+    "euler"
+   ],
+   "title": "샘플러 종류",
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 57,
+   "type": "ManualSigmas",
+   "pos": [
+    1310,
+    1210
+   ],
+   "size": [
+    300,
+    100
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 19,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "SIGMAS",
+     "type": "SIGMAS",
+     "links": [
+      22
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "ManualSigmas"
+   },
+   "widgets_values": [
+    "1.0, 0.978453, 0.95418, 0.926626, 0.89508, 0.845148, 0.704534, 0.414568, 0"
+   ],
+   "title": "8스텝 (제작자 값)",
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 58,
+   "type": "CFGGuider",
+   "pos": [
+    1310,
+    1256
+   ],
+   "size": [
+    300,
+    100
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 20,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 16
+    },
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "link": 17
+    },
+    {
+     "name": "negative",
+     "type": "CONDITIONING",
+     "link": 18
+    }
+   ],
+   "outputs": [
+    {
+     "name": "GUIDER",
+     "type": "GUIDER",
+     "links": [
+      20
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CFGGuider"
+   },
+   "widgets_values": [
+    1.0
+   ],
+   "title": "CFG 1",
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 61,
+   "type": "SamplerCustomAdvanced",
+   "pos": [
+    1310,
+    1302
+   ],
+   "size": [
+    300,
+    100
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 21,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise",
+     "type": "NOISE",
+     "link": 19
+    },
+    {
+     "name": "guider",
+     "type": "GUIDER",
+     "link": 20
+    },
+    {
+     "name": "sampler",
+     "type": "SAMPLER",
+     "link": 21
+    },
+    {
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "link": 22
+    },
+    {
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 23
+    }
+   ],
+   "outputs": [
+    {
+     "name": "output",
+     "type": "LATENT",
+     "links": [
+      24
+     ]
+    },
+    {
+     "name": "denoised_output",
+     "type": "LATENT",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SamplerCustomAdvanced"
+   },
+   "widgets_values": [],
+   "title": "그리기",
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 62,
+   "type": "VAEDecode",
+   "pos": [
+    1310,
+    1348
+   ],
+   "size": [
+    300,
+    100
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 22,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "link": 24
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 25
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      1
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAEDecode"
+   },
+   "widgets_values": [],
+   "title": "그림으로 바꾸기",
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 63,
+   "type": "MarkdownNote",
+   "pos": [
+    -700,
+    0
+   ],
+   "size": [
+    640,
+    1060
+   ],
+   "flags": {},
+   "order": 23,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {},
+   "widgets_values": [
+    "# 쓰는 순서\n1. **1번 사진**에 바꿀 장면, **2번 사진**에 넣을 얼굴을 넣어요. **순서를 뒤집으면 안 돼요.**\n2. 머리 모양까지 바꾸려면 스위치를 켜 두고, 원래 머리를 남기려면 꺼요.\n3. **실행**을 눌러요. 마음에 안 들면 시드 숫자를 바꿔서 몇 장 더 뽑아요.\n\n사진 칸이 빨갛게 보이면 아직 사진을 안 넣은 거예요. 사진을 넣으면 사라져요.\n\n여자 사진이면 글의 '남자'를 '여자'로 바꿔요. 두 사람 사진이면 첫 문장 뒤에 `여자는 그대로 둬.`처럼 남길 사람을 한 줄 더 적어요. **'표정'이라는 말은 지우지 마세요.**\n\n# 모델 파일 5개 (약 16GB)\n**데스크톱 앱:** 오른쪽 위 **자세히 보기 → 모두 다운로드**를 누르면 폴더까지 맞춰서 받아져요. 다 받아도 빨간 테두리가 남아 있으면 새로고침을 누르세요.\n\n**브라우저로 쓰는 분:** 아래 이름을 눌러 받고 `ComfyUI/models/` 안의 폴더에 넣어요.\n\n| 파일 | 폴더 | 크기 |\n|---|---|---|\n| [qwen_image_2.1_turbo_int8_convrot](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/diffusion_models/qwen_image_2.1_turbo_int8_convrot.safetensors) | diffusion_models | 6.8GB |\n| [qwen3vl_8b_int8_convrot](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors) | text_encoders | 8.7GB |\n| [qwen_image_2.1_vae_bf16](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/vae/qwen_image_2.1_vae_bf16.safetensors) | vae | 0.6GB |\n| [Q2.1_Quality_lora](https://huggingface.co/Mayradai/Qwen2.1_quality_lora/resolve/main/Q2.1_Quality_lora.safetensors) | loras | 0.1GB |\n| [Q2.1_id_lora](https://huggingface.co/Mayradai/Qwen2.1_quality_lora/resolve/main/Q2.1_id_lora.safetensors) | loras | 0.06GB |\n\n**커스텀 노드는 필요 없어요.** ComfyUI 0.49와 0.50에서 확인했어요. 노드가 빨갛게 뜨면 먼저 컴피를 업데이트하세요.\n\n# 알아 두기\n- 첫 장은 모델을 읽느라 더 걸려요. 그다음부터 RTX 3090 24GB는 15~18초, RTX 4070 Ti SUPER 16GB는 20초쯤이에요. 결과는 약 100만 화소예요.\n- 눈을 감고 웃는 얼굴은 눈이 떠질 수 있어요.\n- 어두운 옆얼굴은 머리가 회색으로 뜰 수 있어요. 그때는 스위치를 끄세요.\n- **본인 얼굴이나 허락받은 얼굴로만 쓰세요.**\n- **모델은 연구·평가용 라이선스예요.** 상업용으로 쓰려면 Qwen에 따로 허락을 받아야 해요. [원문](https://huggingface.co/Qwen/Qwen-Image-2.1/blob/main/LICENSE)\n"
+   ],
+   "title": "⓪ 먼저 읽기",
+   "color": "#233",
+   "bgcolor": "#355"
+  }
+ ],
+ "links": [
+  [
+   1,
+   62,
+   0,
+   31,
+   0,
+   "IMAGE"
+  ],
+  [
+   2,
+   41,
+   0,
+   42,
+   0,
+   "MODEL"
+  ],
+  [
+   3,
+   42,
+   0,
+   43,
+   0,
+   "MODEL"
+  ],
+  [
+   4,
+   43,
+   0,
+   44,
+   0,
+   "MODEL"
+  ],
+  [
+   5,
+   11,
+   0,
+   51,
+   0,
+   "IMAGE"
+  ],
+  [
+   6,
+   12,
+   0,
+   52,
+   0,
+   "IMAGE"
+  ],
+  [
+   7,
+   20,
+   0,
+   53,
+   0,
+   "BOOLEAN"
+  ],
+  [
+   8,
+   22,
+   0,
+   53,
+   1,
+   "STRING"
+  ],
+  [
+   9,
+   21,
+   0,
+   53,
+   2,
+   "STRING"
+  ],
+  [
+   10,
+   45,
+   0,
+   54,
+   0,
+   "CLIP"
+  ],
+  [
+   11,
+   53,
+   0,
+   54,
+   1,
+   "COMFY_MATCHTYPE_V3"
+  ],
+  [
+   12,
+   51,
+   0,
+   54,
+   2,
+   "IMAGE"
+  ],
+  [
+   13,
+   52,
+   0,
+   54,
+   3,
+   "IMAGE"
+  ],
+  [
+   14,
+   46,
+   0,
+   54,
+   5,
+   "VAE"
+  ],
+  [
+   15,
+   23,
+   0,
+   55,
+   0,
+   "INT"
+  ],
+  [
+   16,
+   44,
+   0,
+   58,
+   0,
+   "MODEL"
+  ],
+  [
+   17,
+   54,
+   0,
+   58,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   18,
+   54,
+   1,
+   58,
+   2,
+   "CONDITIONING"
+  ],
+  [
+   19,
+   55,
+   0,
+   61,
+   0,
+   "NOISE"
+  ],
+  [
+   20,
+   58,
+   0,
+   61,
+   1,
+   "GUIDER"
+  ],
+  [
+   21,
+   56,
+   0,
+   61,
+   2,
+   "SAMPLER"
+  ],
+  [
+   22,
+   57,
+   0,
+   61,
+   3,
+   "SIGMAS"
+  ],
+  [
+   23,
+   54,
+   2,
+   61,
+   4,
+   "LATENT"
+  ],
+  [
+   24,
+   61,
+   0,
+   62,
+   0,
+   "LATENT"
+  ],
+  [
+   25,
+   46,
+   0,
+   62,
+   1,
+   "VAE"
+  ]
+ ],
+ "groups": [
+  {
+   "id": 1,
+   "title": "① 사진 두 장",
+   "bounding": [
+    -20,
+    0,
+    440,
+    1060
+   ],
+   "color": "#8a5a2b",
+   "flags": {}
+  },
+  {
+   "id": 2,
+   "title": "② 머리까지? 얼굴만? · 글 · 시드",
+   "bounding": [
+    460,
+    0,
+    600,
+    940
+   ],
+   "color": "#b07a18",
+   "flags": {}
+  },
+  {
+   "id": 3,
+   "title": "③ 결과",
+   "bounding": [
+    1100,
+    0,
+    800,
+    1060
+   ],
+   "color": "#3f8a59",
+   "flags": {}
+  },
+  {
+   "id": 4,
+   "title": "엔진 (접어 둠 — 건드릴 필요 없음)",
+   "bounding": [
+    0,
+    1130,
+    1740,
+    274
+   ],
+   "color": "#59636e",
+   "flags": {}
+  }
+ ],
+ "config": {},
+ "extra": {
+  "linearData": {
+   "inputs": [
+    [
+     11,
+     "image"
+    ],
+    [
+     12,
+     "image"
+    ],
+    [
+     20,
+     "value"
+    ],
+    [
+     21,
+     "value"
+    ],
+    [
+     22,
+     "value"
+    ],
+    [
+     23,
+     "value"
+    ]
+   ],
+   "outputs": [
+    31
+   ]
+  }
+ },
+ "version": 0.4
+}
