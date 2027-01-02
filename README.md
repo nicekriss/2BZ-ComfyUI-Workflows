@@ -48,7 +48,7 @@ ComfyUI 기본 노드 `Create Bounding Boxes`로 사람·물건·글자가 들�
 
 대본을 붙여 넣으면 내 ComfyUI가 목소리(VoxCPM2)·그림(H3 Image)·영상(H3)·자막을 만들어 세로 쇼츠로 완성합니다. 컷마다 무엇을 보여 줄지는 LM Studio의 로컬 언어 모델이 정하고, 거슬리는 컷은 한국어로 말해서 다시 만듭니다.
 
-**[한줄쇼츠 ZIP 다운로드 · v1.0.0](https://github.com/nicekriss/2BZ-ComfyUI-Workflows/releases/download/hanjul-shorts-v1.0.0/2BZ-HanjulShorts-v1.0.0.zip)** · [사용 안내](HanjulShorts/README.md)
+**[한줄쇼츠 ZIP 다운로드 · v1.0.1](https://github.com/nicekriss/2BZ-ComfyUI-Workflows/releases/download/hanjul-shorts-v1.0.1/2BZ-HanjulShorts-v1.0.1.zip)** · [사용 안내](HanjulShorts/README.md)
 
 - 필요: Windows, ComfyUI 데스크톱, LM Studio, VoxCPM2 노드, MiniMax H3·H3 Image 모델(사용 승인 필요)
 - 확인한 환경: RTX 3090 24GB (21컷 첫 완성본까지 약 1시간 26분)
