@@ -2,7 +2,7 @@
 
 대본을 붙여 넣으면 **내 컴퓨터의 ComfyUI**가 목소리·그림·영상·자막을 만들어 세로 정보 쇼츠(1080x1920)로 완성하는 프로그램입니다. 생성 비용은 0원이고, 거슬리는 컷만 한국어로 말해서 다시 만듭니다.
 
-**[한줄쇼츠 ZIP 다운로드 · v1.0.0](https://github.com/nicekriss/2BZ-ComfyUI-Workflows/releases/download/hanjul-shorts-v1.0.0/2BZ-HanjulShorts-v1.0.0.zip)**
+**[한줄쇼츠 ZIP 다운로드 · v1.0.1](https://github.com/nicekriss/2BZ-ComfyUI-Workflows/releases/download/hanjul-shorts-v1.0.1/2BZ-HanjulShorts-v1.0.1.zip)**
 
 ## 쓰는 법
 
